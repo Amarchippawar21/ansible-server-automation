@@ -1,0 +1,7 @@
+---
+- hosts: web
+  become: yes
+  tasks:
+    - name: Install Docker (placeholder)
+      debug:
+        msg: "Install Docker tasks go here"
